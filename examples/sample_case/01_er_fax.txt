@@ -1,0 +1,9 @@
+FAX RECEIVED 08/15/2026 09:12 FROM: BELLEVUE ER RECORDS
+Date of Service: 08/14/2026
+Facility: Bellevue Emergency Department
+Provider: Dr. Elena Vance, MD
+Specialty: Emergency
+Chief Complaint: Motor vehicle collision, cervical strain and lumbar pain.
+Assessment: S13.4XXA Cervical sprain; M54.50 Low back pain.
+Plan: Discharged with muscle relaxants; referred to physical therapy. Ordered MRI cervical spine if pain persists.
+Total Billed: $2,480.00

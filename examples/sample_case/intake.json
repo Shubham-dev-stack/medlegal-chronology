@@ -1,0 +1,8 @@
+{
+  "claimant_name": "Jordan Rivera",
+  "incident_date": "2026-08-14",
+  "mechanism_of_injury": "Rear-end motor vehicle collision at red light",
+  "initial_symptoms": ["neck stiffness", "lower back pain", "headache"],
+  "police_report_filed": true,
+  "fault_notes": "Other driver cited for following too closely"
+}

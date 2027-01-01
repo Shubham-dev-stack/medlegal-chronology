@@ -5,5 +5,6 @@ Provider: Dr. Elena Vance, MD
 Specialty: Emergency
 Chief Complaint: Motor vehicle collision, cervical strain and lumbar pain.
 Assessment: S13.4XXA Cervical sprain; M54.50 Low back pain.
+CPT: 99284, 72040
 Plan: Discharged with muscle relaxants; referred to physical therapy. Ordered MRI cervical spine if pain persists.
 Total Billed: $2,480.00

@@ -4,14 +4,16 @@ build-backend = "hatchling.build"
 
 [project]
 name = "medlegal-chronology"
-version = "0.1.0"
-description = "Async Python pipeline for turning messy faxed/OCR medical records and personal-injury intake into structured chronologies with treatment-gap and missing-record detection."
+version = "0.2.0"
+description = "Async Python pipeline for turning messy faxed/OCR medical PDFs and voice intake transcripts into structured medlegal chronologies with gap, billing, and missing-record checks."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
 authors = [{ name = "Shubham Kumar", email = "shubhamcyberr@gmail.com" }]
 dependencies = [
+  "httpx>=0.27.0",
   "pydantic>=2.0.0",
+  "pypdf>=5.0.0",
 ]
 
 [project.scripts]
@@ -21,6 +23,7 @@ medlegal-chronology = "medlegal_chronology.cli:main"
 dev = [
   "pytest>=8.0",
   "pytest-asyncio>=0.24",
+  "respx>=0.22",
   "ruff>=0.8",
 ]
 

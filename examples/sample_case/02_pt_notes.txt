@@ -3,6 +3,7 @@ Facility: Metro Physical Therapy
 Provider: Marcus Chen, DPT
 Specialty: Physical Therapy
 Diagnosis: M54.2 Cervicalgia, M54.50 Low back pain.
+CPT: 97161, 97110
 Notes: Initial PT evaluation; reduced cervical range of motion.
 Total Billed: $320.00
 --- PAGE 2 ---
@@ -12,6 +13,7 @@ Facility: Bellevue Emergency Department
 Provider: Dr. Elena Vance, MD
 Specialty: Emergency
 Assessment: S13.4XXA Cervical sprain; M54.50 Low back pain.
+CPT: 99284, 72040
 Total Billed: $2,480.00
 --- PAGE 3 ---
 Visit Date: October 12, 2026
@@ -19,5 +21,6 @@ Facility: Downtown Spine & Ortho
 Provider: Dr. Priya Nair, DO
 Specialty: Orthopedics
 Diagnosis: M54.2 Cervicalgia, M51.26 Lumbar disc displacement.
+CPT: 99204
 Notes: Follow-up after 48-day gap in treatment. Ordered MRI lumbar spine.
 Billed: $650.00
